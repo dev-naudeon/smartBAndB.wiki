@@ -82,7 +82,8 @@ _ex-fonc-6 :_ Le système doit permettre de rattacher un ou plusieurs produits �
 _ex-fonc-7 :_ Le système doit permettre de gérer les fournisseurs des produits.
 
 _ex-fonc-8 :_ Le système doit permettre de gérer des stocks sur ces produits (entrés / sorties, inventaires).
-Au niveau des réservations
+
+### Au niveau des réservations
 
 _ex-fonc-9 :_ Le système doit permettre la saisie des réservations soit par le propriétaire soit directement par le client en y intégrant le cas échéant directement des prestations complémentaires..
 
